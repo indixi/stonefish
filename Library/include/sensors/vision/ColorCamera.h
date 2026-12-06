@@ -88,6 +88,9 @@ namespace sf
         
         //! A method returning the exposure compensation factor [EV].
         Scalar getExposureCompensation() const;
+        //! Render-thread exposure adaptation control; false preserves the current gain.
+        void setAutomaticExposure(bool enabled);
+        bool getAutomaticExposure() const;
     
         //! A method returning the pointer to the image data.
         /*!

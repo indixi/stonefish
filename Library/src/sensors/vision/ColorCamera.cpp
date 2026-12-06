@@ -60,6 +60,17 @@ Scalar ColorCamera::getExposureCompensation() const
         return Scalar(0);
 }
 
+void ColorCamera::setAutomaticExposure(bool enabled)
+{
+    if(glCamera != nullptr)
+        glCamera->setAutomaticExposure(enabled);
+}
+
+bool ColorCamera::getAutomaticExposure() const
+{
+    return glCamera == nullptr || glCamera->usingAutoExposure();
+}
+
 void* ColorCamera::getImageDataPointer(unsigned int index)
 {
     return imageData;

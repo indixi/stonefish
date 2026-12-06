@@ -252,6 +252,8 @@ namespace sf
 		
 		//! A method informing if auto exposure function is enabled.
         bool usingAutoExposure();
+        //! Enable adaptation, or freeze the current exposure texture. Render thread only.
+        void setAutomaticExposure(bool enabled);
 		
         //! A static method to load shaders.
         static void Init(const RenderSettings& rSettings);

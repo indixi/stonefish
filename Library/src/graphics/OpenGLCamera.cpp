@@ -389,6 +389,11 @@ bool OpenGLCamera::usingAutoExposure()
 	return autoExposure;
 }
 
+void OpenGLCamera::setAutomaticExposure(bool enabled)
+{
+    autoExposure = enabled;
+}
+
 void OpenGLCamera::SetProjection()
 {
     ((GraphicalSimulationApp*)SimulationApp::getApp())->getGLPipeline()->getContent()->SetProjectionMatrix(projection);
